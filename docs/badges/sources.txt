@@ -1,0 +1,4 @@
+ShieldCN • VoiceForge Obsidian
+setup.svg  https://shieldcn.dev/badge/Start-Quickstart-22654e.svg?logo=lu:Mic&variant=default&mode=light
+architecture.svg  https://shieldcn.dev/badge/Explore-Architecture-37465d.svg?logo=lu:Layers&variant=default&mode=light
+receipt.svg  https://shieldcn.dev/badge/Inspect-BLACKBOX-3f434c.svg?logo=lu:CircleCheck&variant=default&mode=light

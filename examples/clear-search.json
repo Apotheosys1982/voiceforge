@@ -1,0 +1,21 @@
+{
+  "live": "545f6b11d095e259cbb706b85c6ee93f790cbc27ffc2cf6495c928ad5c9a0d83",
+  "draft": "bf377322998a03219af340abca1a3284a7e5e9df10719331816240514e582faf",
+  "edits": [
+    {
+      "file": "web/index.html",
+      "before": "  <label class=\"search\"><i data-icon=\"search\"></i><input type=\"search\" id=\"search\" placeholder=\"Search projects\" aria-label=\"Search projects\"></label>",
+      "after": "  <div class=\"search\"><i data-icon=\"search\"></i><input type=\"search\" id=\"search\" placeholder=\"Search projects\" aria-label=\"Search projects\"><button type=\"button\" id=\"clear-search\" aria-label=\"Clear search\" title=\"Clear search\" hidden><span aria-hidden=\"true\">×</span></button></div>"
+    },
+    {
+      "file": "web/style.css",
+      "before": ".search input{width:100%;outline:0}",
+      "after": ".search input{width:100%;min-width:0;outline:0}\n.search input::-webkit-search-cancel-button{-webkit-appearance:none}\n#clear-search{flex:none;width:28px;min-height:28px;font-size:1.2em;line-height:1;color:var(--soft)}"
+    },
+    {
+      "file": "web/studio.js",
+      "before": "$('#search').oninput=e=>all('.item').forEach(n=>n.hidden=!n.textContent.toLowerCase().includes(e.target.value.toLowerCase()))",
+      "after": "function filterProjects(){\n const value=$('#search').value\n all('.item').forEach(n=>n.hidden=!n.textContent.toLowerCase().includes(value.toLowerCase()))\n $('#clear-search').hidden=!value.length\n}\n$('#search').oninput=filterProjects\n$('#clear-search').onclick=()=>{\n $('#search').value=''\n filterProjects()\n $('#search').focus()\n}"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Local security model
+
+Use trusted project files on a single operator's Mac. Local processes with the operator's privileges can read session files and are outside the trust boundary. Keep ports on loopback. Never reverse proxy this service. Close stale tabs after restart. Work with one command tab at a time.
+
+Selecting a project resolves local metadata. Pressing Send shares the instruction, attached text and selected project excerpts with the signed-in Codex service. Review them for personal information, licenses and secrets before use. Speech transcription is configured for on-device only. Recordings and Codex conversations are distinct data flows. Avoid sensitive data on screen. Never include sensitive material in project names or descriptions. The GitHub button navigates to the registered link only when clicked. Use separate VF_HOME and VF_PORT values for independent libraries.
+
+Treat edits as untrusted code. Read the entire diff. Decline any external transfer, credential access, destructive edit, deployment or spending request. No external-action approval pathway exists in this version. Preview origins are isolated from studio credentials. Preview code is still executable. Do not register unrelated or untrusted HTML or executable files. The project directory, catalog and launcher must remain under operator control.
+
+The service records plaintext conversation history, development files, local paths and thread IDs in the private state directory. Protect backups. Never commit that directory, .env files, the Codex profile, local recordings, generated launch URLs, cookies or downloaded projects. Report issues privately to the owner.
+
+To answer cross-project questions the signed-in Codex session also receives the studio catalog, project names, descriptions, status, recent activity times and pending/verified flags. Messages, attachments and code from other project threads stay outside that context. Speech synthesis is local. The supplementary installer contacts package and model hosts during installation only. Replay doesn't contact Codex.
+
+Self-development sends the four browser sources and architecture description to the existing Codex thread. The isolated candidate can see the self-project message snapshot. Do not put secrets in it. Preview mode is enforced server-side. Inspect JavaScript carefully before approving promotion because it becomes trusted studio UI on the main origin. No proposal can directly target native or server source, dependencies, release records or other filesystem paths. Only a trusted local operator should run this studio. Use tools/recover.ts if the interface stops working.

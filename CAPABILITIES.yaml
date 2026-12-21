@@ -1,0 +1,19 @@
+edition: VoiceForge Obsidian
+version: "0.2.0"
+entry: AGENTS.md
+workflows: docs/workflows.md
+evidence: BLACKBOX.json
+capabilities:
+  - {name: curated_library, source: src/projects.ts, check: tests/library.ts}
+  - {name: handoff, source: tools/forge.ts, check: tests/library.ts}
+  - {name: selected_context, source: src/context.ts, check: tests/dialogue.ts}
+  - {name: reviewed_edits, source: src/projects.ts, check: tests/core.ts}
+  - {name: preview, source: src/preview.ts, check: tools/check-local.mjs}
+  - {name: navigation, source: web/studio.js, check: tools/check-navigation.mjs}
+  - {name: releases, source: src/releases.ts, check: tests/releases.ts}
+  - {name: candidate, source: src/self.ts, check: tools/review-self.mjs}
+  - {name: playback_segmentation, source: web/speech.js, check: tests/dialogue.ts}
+  - {name: speech_recognition, source: native/Speech.swift, check: tools/check-speech.sh, requires: macOS-permission}
+  - {name: local_replay, source: src/speech.ts, check: tools/check-replay.mjs, requires: long-reply}
+  - {name: codex, source: src/agent.ts, requires: operator-sign-in-and-allowance}
+excluded: [automatic-repo-discovery, arbitrary-source-writes, remote-push, public-runtime-hosting]

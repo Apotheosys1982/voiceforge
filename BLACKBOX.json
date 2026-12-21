@@ -1,0 +1,76 @@
+{
+  "edition": "VoiceForge 0.2.0 standalone",
+  "platform": "macOS arm64, Node 22.22.3, Swift 6.3.3, Chrome",
+  "results": {
+    "npm ci --ignore-scripts --no-fund --no-audit": "passed",
+    "npm run build": "TypeScript, Swift helper build, local signing and probe passed",
+    "npm test": {
+      "passed": 13,
+      "failed": 0
+    },
+    "tools/review.mjs": {
+      "passedViewports": [
+        [
+          1586,
+          992
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          1440,
+          900
+        ],
+        [
+          1920,
+          1080
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          320,
+          780
+        ]
+      ],
+      "scope": "Layout, library search, settings and demo mode in Chrome"
+    },
+    "tools/check-local.mjs": "Rejected incorrect origin and bearer. Verified VoiceForge and both example previews.",
+    "tools/check-navigation.mjs": "Project switch, independent tab, preserved draft, no send, rejected oversized attachment.",
+    "tools/review-self.mjs": "Staged fixture, separate origin, keyboard clearing, focus, disabled candidate actions and unchanged active UI.",
+    "library": "Fresh registry copied and verified. Refused overwrites and detected altered HTML and registry."
+  },
+  "priorCaseStudy": {
+    "input": "typed via browser automation",
+    "approval": "automated for the isolated acceptance exercise only",
+    "surface": "ALPINE 1.5.4 src/ride.css",
+    "browser": "Chrome 1440x900 free descent",
+    "speedBefore": [
+      37.44,
+      23
+    ],
+    "speedAfter": [
+      1181.02,
+      23
+    ],
+    "previewReloadObserved": true,
+    "rollbackMatchesBaseline": true
+  },
+  "limitations": [
+    "Historical ALPINE exercise used a separate production adapter.",
+    "No live SDK turn, microphone session, audio quality or production promotion claimed in this public packaging run.",
+    "Viewport checks simulate widths in Chrome.",
+    "Library digests verify registered inputs only. They do not restore studio conversations or verify live applications."
+  ],
+  "captures": {
+    "docs/gallery/alpine-result.jpg": "6d67cc9d701805a38a0ae2b0472e3c7251d6457fd49df97de9f60cf1305e4fe5",
+    "docs/gallery/alpine-review.jpg": "d00b8242fbd4b44f797f9d101bb0ca7777f5459de6022e1f614714d391ef19fa",
+    "docs/gallery/mission-control.jpg": "eb4f8085cb8e8e0acc270217c2ea174e47fbc005fd1ec3bcf20e7a9a79dfd002",
+    "docs/gallery/obsidian.jpg": "7bbab20d3d1efe5022eba4b84d3db11b70c567792ceb7c76109396dc4443009e",
+    "docs/gallery/spatial-brief.jpg": "6659dd2ebe4a37688fdec9e420052c36426e27fc20d16811a8465c11fb22b865",
+    "docs/gallery/spatial-studio.jpg": "af2ebec1f5ab371d0e8b1c602a59b1a5bf7c2320f00405ab7e2c69dbc1fe6717",
+    "docs/gallery/spatial.jpg": "3c0e993275fa6c7f9ffca7f9b53a2403b32f4fafdae756c9576a66e88f6da6c2"
+  }
+}

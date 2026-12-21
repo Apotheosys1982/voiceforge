@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0b10">
+<title>VoiceForge · Obsidian</title>
+<link rel="icon" href="/icons/mic.svg">
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/studio.js"></script>
+</head>
+<body>
+<header>
+  <h1><svg viewBox="0 0 48 38" aria-hidden="true"><path d="M4 13v12m10-18v24M24 3v32M34 9v20m10-15v10"/></svg>VoiceForge</h1>
+  <span id="connection">Connecting</span>
+  <button id="record" hidden><i data-icon="circle"></i><span>Record</span></button>
+  <button id="demo" aria-label="Demo mode" aria-pressed="false"><i data-icon="monitor-play"></i><span>Demo mode</span></button>
+  <button id="settings" title="Voice settings" aria-label="Voice settings"><i data-icon="settings"></i></button>
+</header>
+<div class="studio">
+ <aside>
+  <div class="library-title">Projects<button id="collapse" aria-label="Collapse library"><i data-icon="chevrons-left"></i></button></div>
+  <label class="search"><i data-icon="search"></i><input type="search" id="search" placeholder="Search projects" aria-label="Search projects"></label>
+  <nav id="projects" aria-label="Project library"></nav>
+  <div class="stamp">BARROS</div>
+ </aside>
+ <main>
+  <section class="workspace">
+   <button id="expand" aria-label="Show library"><i data-icon="panel-left"></i></button>
+   <button class="identity" title="Workspace details and rollback"><b class="project"></b><span><i data-icon="git-branch"></i>development</span></button>
+   <a id="repository" target="_blank" rel="noopener noreferrer" hidden>GitHub</a>
+   <button id="verify"><i data-icon="circle-check"></i>Verify</button>
+   <button id="launch">Open app<i data-icon="arrow-up-right"></i></button>
+  </section>
+  <section id="stage" aria-label="Studio versions" hidden></section>
+  <section id="history" aria-label="Conversation">
+   <div id="empty"><canvas id="signature" width="1080" height="220" aria-hidden="true"></canvas><h2>How can I help you today?</h2><p id="brief"></p></div>
+   <div id="messages" role="log"></div>
+  </section>
+  <div id="bottom">
+   <div id="feedback" role="status"></div>
+   <form id="composer">
+    <textarea rows="1" maxlength="6000" id="command" aria-label="Instruction" placeholder="Ask a question or give an instruction…"></textarea>
+    <div id="file" hidden></div>
+    <div class="controls">
+     <input type="file" accept=".txt,.md,.css,.js,.json,.ts,.html" hidden id="attached">
+     <button type="button" id="attach" aria-label="Attach a text file" title="Attach a text file"><i data-icon="paperclip"></i></button>
+     <button type="button" class="context" title="Workspace details"><i data-icon="folder"></i><span class="project"></span></button>
+     <button type="button" id="sound" aria-label="Mute speech" title="Mute speech"><i data-icon="volume-2"></i></button>
+     <button type="button" id="mic" aria-label="Listen" title="Listen"><i data-icon="mic"></i></button>
+     <button id="send" aria-label="Send" disabled><i data-icon="arrow-up"></i></button>
+    </div>
+   </form>
+   <div class="status"><button id="speech"><i data-icon="mic-off"></i><span>Microphone off</span></button><canvas id="wave" width="240" height="44" hidden></canvas><button id="again" hidden><i data-icon="rotate-ccw"></i>Replay</button><button id="interrupt" hidden>Interrupt</button><button id="cancel" hidden>Cancel task</button><span id="hint"><i data-icon="corner-down-left"></i>Send</span></div>
+  </div>
+ </main>
+</div>
+<dialog id="panel"><button class="close" aria-label="Close"><i data-icon="x"></i></button><div id="content"></div></dialog>
+</body></html>

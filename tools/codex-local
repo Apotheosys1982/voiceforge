@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+[ "$1" = exec ] || exit 64
+shift
+exec codex exec --ignore-user-config "$@"

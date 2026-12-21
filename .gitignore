@@ -1,0 +1,24 @@
+node_modules/
+build/
+.DS_Store
+.env*
+.probe.mjs
+*.mov
+*.mp4
+*.webm
+.qa.mjs
+/node_modules
+
+# Local registrations and studio state
+.local/
+*.local.json
+launch.url
+studio.json
+*.pid
+*.log
+*.pem
+*.key
+*.p12
+*.aiff
+*.wav
+.codex/

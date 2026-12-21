@@ -1,0 +1,16 @@
+[
+  {
+    "id": "spatial",
+    "name": "BARROS Spatial",
+    "description": "Agent kit for creating original 3D assets. This workspace edits a local project brief. The linked repository contains the public workflows and Blender example.",
+    "repository": "https://github.com/Apotheosys1982/barros-spatial-agent-kit",
+    "entry": "spatial.html"
+  },
+  {
+    "id": "alpine",
+    "name": "ALPINE",
+    "description": "Supernova snowboarding game. This workspace edits a local playtest brief. The game and its production assets are separate.",
+    "repository": "https://github.com/Apotheosys1982/alpine",
+    "entry": "alpine.html"
+  }
+]
