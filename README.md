@@ -1,6 +1,14 @@
-<p align="center"><sub>BARROS &nbsp; / &nbsp; OBSIDIAN EDITION &nbsp; / &nbsp; v0.2.0</sub></p>
+<p align="center"><sub>BARROS &nbsp; / &nbsp; OBSIDIAN EDITION &nbsp; / &nbsp; v0.2.1</sub></p>
 
 <h1 align="center">VoiceForge</h1>
+
+[![VoiceForge v0.2.1](docs/surface/release.svg)](https://github.com/Apotheosys1982/voiceforge/releases/tag/v0.2.1) · [**Open the public tour**](https://barros-voiceforge.netlify.app/) · [Mobile view](docs/surface/mobile.webp) · [Verification](docs/surface/BLACKBOX.json)
+
+Browse a project, inspect the search interface and compare desktop and compact views. The public tour uses captured examples. Run the kit locally for voice and project controls.
+
+![VoiceForge public view](docs/surface/desktop.webp)
+
+The tour has no microphone, private workspace, agent or execution access. The local workstation remains separate.
 
 <p align="center">
   <strong>Voice-directed mission control for the projects you choose.</strong><br>

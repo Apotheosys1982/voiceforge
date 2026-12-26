@@ -1,0 +1,38 @@
+{
+  "work": "BRS-SURFACE-ROLLOUT-002",
+  "product": "VoiceForge",
+  "version": "v0.2.1",
+  "upstream": "8a34db1f72b56f6adc271c204d317b6ca0fc8894",
+  "surface": "cded9061060dd1646ea1ddb68174a91eb2a36584",
+  "url": "https://barros-voiceforge.netlify.app/",
+  "netlify": "6b3045590c700198ba05cece",
+  "verifiedFiles": 7,
+  "method": "Fresh Chrome contexts, service workers blocked, original Netlify production paths and byte inventory compared by file SHA-1. Screenshot digests use SHA-256.",
+  "publicChecks": {
+    "desktop": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "interactive walkthrough and project search exhibit"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "6d2e52a91c7f1e88f934550ab8fc99c6998c7fe9ce12c0e07192ec434af49d45"
+    },
+    "mobile": {
+      "actions": [
+        "theme keyboard toggle and return",
+        "interactive walkthrough and project search exhibit"
+      ],
+      "widthChecks": 8,
+      "chrome": "159.0.8154.113",
+      "screenshot": "d770825ce806e83563f9aaea8be78dc0e08453d352343e5df50cea66b29fcdec"
+    }
+  },
+  "local": "Local project switching, independent tabs, draft retention, attachment rejection and six layouts.",
+  "boundaries": "The tour has no microphone, private workspace, agent or execution access. The local workstation remains separate.",
+  "notExercised": [
+    "Physical iPhone",
+    "Existing device cache migration",
+    "Screen reader"
+  ]
+}

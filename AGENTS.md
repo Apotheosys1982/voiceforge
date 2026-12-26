@@ -1,3 +1,7 @@
+## Surface edition · v0.2.1
+
+Read [BARROS Surface v0.1.0](https://github.com/Apotheosys1982/barros-surface/tree/v0.1.0) and its adoption guide before changing shared styles. Keep the product workflow and access boundaries. Check keyboard theme switching, layout at 320 through 1440 pixels, production links, screenshots and [behavior](docs/surface/BLACKBOX.json) after updates. The tour has no microphone, private workspace, agent or execution access. The local workstation remains separate. BRS-SURFACE-ROLLOUT-002 covers this edition only. Earlier instructions retain their historical scope.
+
 # VoiceForge · Agent entry point
 
 Help the operator build a mission control for the projects they deliberately select. First identify the outcome, intended user, target machine, approved inputs, editable boundary and one observable success criterion. If no project is specified, use the supplied examples. Never search for a private BARROS checkout.

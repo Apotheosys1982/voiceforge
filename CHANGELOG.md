@@ -1,3 +1,9 @@
+## What’s new in VoiceForge v0.2.1
+
+Browse a project, inspect the search interface and compare desktop and compact views. The public tour uses captured examples. Run the kit locally for voice and project controls.
+
+The tour has no microphone, private workspace, agent or execution access. The local workstation remains separate.
+
 # VoiceForge · Obsidian Edition
 
 ## 0.2.0 · Public agent kit
