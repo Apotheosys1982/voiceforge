@@ -14,3 +14,7 @@ Help the operator build a mission control for the projects they deliberately sel
 6. Return a runnable result, assumptions, commands, measured checks, remaining gaps and a recovery route using [the handoff template](docs/handoff.md). Retain the approved original. A local change does not authorize publication, purchase or external transfers.
 
 For VoiceForge maintenance, read [Obsidian](design/OBSIDIAN.md) and [the candidate workflow](docs/SELF-DEVELOPMENT.md). Keep the editable browser surface separate from the trusted host and recovery tools. Run the build, tests, browser checks and public kit checks. Retain local ShieldCN artwork, its source ledger and descriptive links. BARROS maintainers also run ShieldCN preflight on the outgoing commit. External users need no private tools to run this kit.
+
+## Public presentation
+
+Apply the [Surface v0.1.0 presentation gate](https://github.com/Apotheosys1982/barros-surface/blob/main/PRESENTATION.md) before closing any public release. Verify the linked demo, desktop and mobile task, installed identity, server-delivered social preview and GitHub presentation. Run the Surface negative controls and compare live bytes against the approved build. Preserve runtime ownership and private boundaries.

@@ -99,3 +99,9 @@ Use Node 22.18 or later for the kit. Follow [Quickstart](QUICKSTART.md) for the 
 ---
 
 <sub>John Barros · BARROS &nbsp; / &nbsp; <a href="docs/badges/sources.txt">ShieldCN badge sources</a> · <a href="docs/gallery/README.md">Studio export and capture credits</a></sub>
+
+## Public presentation
+
+[Open VoiceForge](https://barros-voiceforge.netlify.app/) · [Install identity and release notes](presentation/RELEASE.md)
+
+[![Public preview for VoiceForge](presentation/files/barros-card-945f52f5ae.jpg)](https://barros-voiceforge.netlify.app/)

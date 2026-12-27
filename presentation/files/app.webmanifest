@@ -1,0 +1,30 @@
+{
+  "name": "BARROS VoiceForge",
+  "short_name": "VoiceForge",
+  "id": "/",
+  "scope": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0B513B",
+  "background_color": "#F5F7F4",
+  "icons": [
+    {
+      "src": "https://barros-voiceforge.netlify.app/barros-192-514fbcb2fc.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-voiceforge.netlify.app/barros-512-566aa2af2f.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://barros-voiceforge.netlify.app/barros-512-566aa2af2f.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
